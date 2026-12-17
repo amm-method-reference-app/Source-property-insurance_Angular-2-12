@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "es2015",
+    "module": "esnext",
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "lib": ["es2018", "dom"],
+    "noImplicitAny": true,
+    "noUnusedLocals": true,
+    "types": ["node"],
+    "outDir": "dist-tsc"
+  },
+  "include": ["src/**/*.ts"]
+}

@@ -1,0 +1,12 @@
+Error: ENOENT: no such file or directory, lstat 'C:\Users\ShashankSingh\AppData\Local\Claude-3p\scratch-workspaces\e8141ad1-248f-49de-8649-e189493eda26\00000000-0000-4000-8000-000000000001\scratch-2026-12-16-abbb63\Source-property-insurance_Angular-2-12\client-ng4\src\app\tsconfig.aot.json'
+    at Object.lstatSync (node:fs:1656:25)
+    at Object.main (C:\Users\ShashankSingh\AppData\Local\Claude-3p\scratch-workspaces\e8141ad1-248f-49de-8649-e189493eda26\00000000-0000-4000-8000-000000000001\scratch-2026-12-16-abbb63\Source-property-insurance_Angular-2-12\client-ng4\node_modules\@angular\tsc-wrapped\src\main.js:59:21)
+    at main (C:\Users\ShashankSingh\AppData\Local\Claude-3p\scratch-workspaces\e8141ad1-248f-49de-8649-e189493eda26\00000000-0000-4000-8000-000000000001\scratch-2026-12-16-abbb63\Source-property-insurance_Angular-2-12\client-ng4\node_modules\@angular\compiler-cli\src\main.js:19:16)
+    at Object.<anonymous> (C:\Users\ShashankSingh\AppData\Local\Claude-3p\scratch-workspaces\e8141ad1-248f-49de-8649-e189493eda26\00000000-0000-4000-8000-000000000001\scratch-2026-12-16-abbb63\Source-property-insurance_Angular-2-12\client-ng4\node_modules\@angular\compiler-cli\src\main.js:35:5)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at node:internal/main/run_main_module:28:49
+Compilation failed

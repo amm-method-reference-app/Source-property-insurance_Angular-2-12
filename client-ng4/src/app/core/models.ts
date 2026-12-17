@@ -1,0 +1,45 @@
+// Shared DTOs mirroring the Express API. Money is carried as integer cents.
+export type Role = 'admin' | 'underwriter' | 'agent' | 'adjuster' | 'viewer';
+export type PolicyStatus = 'quoted' | 'referred' | 'bound' | 'cancelled';
+
+export interface User { id: number; username: string; fullName: string; role: Role; }
+export interface LoginResult { token: string; user: User; }
+export interface CustomerRow { id: number; fullName: string; email: string; }
+export interface NewCustomer {
+  fullName: string; email: string; phone: string; address: string; propertyType: string; yearBuilt: number;
+}
+export interface CreatedCustomer { customerId: number; propertyId: number; }
+export interface Quote { propertyId: number; coverageLimitCents: number; premiumCents: number; referred: boolean; }
+export interface PolicyRow { id: number; policyNo: string; status: PolicyStatus; premiumCents: number; coverageLimitCents: number; }
+export interface BoundPolicy { policyId: number; policyNo: string; status: PolicyStatus; }
+export interface ClaimRow { id: number; claimNo: string; status: string; reserveCents: number; paidCents: number; }
+export interface AuditRow { id: number; username: string; action: string; entity: string; entity_id: string; outcome: string; at: string; }
+
+export interface Dashboard {
+  customers: number; boundPolicies: number; referredPolicies: number; openClaims: number; outstandingCents: number; openTasks: number;
+}
+export interface InvoiceRow { id: number; policyNo: string; amountCents: number; paidCents: number; dueDate: string; status: string; }
+export interface InvoicePayResult { invoiceId: number; paidCents: number; balanceCents: number; }
+export interface TaskRow { id: number; title: string; entity: string | null; entityId: string | null; assignee: string; dueDate: string | null; status: string; }
+export interface NewTask { title: string; assignee: string; dueDate: string; entity?: string; entityId?: string; }
+export interface DocumentRow { id: number; entity: string; entityId: number; title: string; createdBy: string; createdAt: string; }
+export interface DocumentFull { id: number; entity: string; entityId: number; title: string; content: string; }
+export interface JobRun { id: number; job: string; startedAt: string; affected: number; outcome: string; detail: string | null; }
+export interface JobList { jobs: string[]; runs: JobRun[]; }
+export interface JobResult { job: string; affected: number; outcome: string; }
+export interface UserRow { id: number; username: string; fullName: string; role: Role; active: number; lockedUntil: string | null; }
+export interface CustomerDetail extends CustomerRow {
+  phone: string | null;
+  properties: { id: number; address: string; propertyType: string; yearBuilt: number }[];
+  policies: PolicyListItem[];
+}
+export interface PolicyListItem {
+  id: number; policyNo: string; status: PolicyStatus; propertyId: number; premiumCents: number; coverageLimitCents: number;
+  effectiveDate: string; expiryDate: string;
+}
+export interface PolicyDetail extends PolicyListItem {
+  customerId: number; customerName: string; address: string; yearBuilt: number;
+  claims: ClaimRow[];
+  invoices: { id: number; amountCents: number; paidCents: number; dueDate: string; status: string }[];
+}
+export interface MenuItem { label: string; path: string; roles?: Role[]; }

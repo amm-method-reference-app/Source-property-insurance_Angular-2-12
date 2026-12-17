@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "group": "backend",
+      "kind": "application",
+      "files": 5,
+      "physical": 869,
+      "code": 785
+    },
+    {
+      "group": "backend",
+      "kind": "tests",
+      "files": 2,
+      "physical": 357,
+      "code": 330
+    },
+    {
+      "group": "client-ng12",
+      "kind": "application",
+      "files": 55,
+      "physical": 2107,
+      "code": 1873
+    },
+    {
+      "group": "client-ng12",
+      "kind": "tests",
+      "files": 2,
+      "physical": 384,
+      "code": 345
+    },
+    {
+      "group": "client-ng4",
+      "kind": "application",
+      "files": 40,
+      "physical": 1649,
+      "code": 1465
+    },
+    {
+      "group": "client-ng4",
+      "kind": "tests",
+      "files": 2,
+      "physical": 388,
+      "code": 350
+    },
+    {
+      "group": "client-ng7",
+      "kind": "application",
+      "files": 43,
+      "physical": 1566,
+      "code": 1399
+    },
+    {
+      "group": "client-ng7",
+      "kind": "tests",
+      "files": 2,
+      "physical": 322,
+      "code": 293
+    },
+    {
+      "group": "client-ng9",
+      "kind": "application",
+      "files": 51,
+      "physical": 1511,
+      "code": 1355
+    },
+    {
+      "group": "client-ng9",
+      "kind": "tests",
+      "files": 2,
+      "physical": 327,
+      "code": 296
+    }
+  ],
+  "totalPhys": 9480,
+  "totalCode": 8491
+}
